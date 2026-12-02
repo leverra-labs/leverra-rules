@@ -1,0 +1,1 @@
+{ "name": "Example 1-step, $100k", "size": 100000, "targetPct": 10, "dailyLossPct": 4, "maxDrawdownPct": 6, "trailing": true, "minDays": 5 }

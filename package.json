@@ -1,0 +1,31 @@
+{
+  "name": "leverra-rules",
+  "version": "0.1.0",
+  "description": "Prop challenge rules and perps trading math as plain TypeScript: rule checker, day-by-day replay, Hyperliquid liquidation price, position sizing, PnL and funding cost. The same code the Leverra terminal runs. Zero dependencies, works offline.",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/leverra-labs/leverra-rules#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/leverra-labs/leverra-rules.git" },
+  "bugs": { "url": "https://github.com/leverra-labs/leverra-rules/issues" },
+  "author": "Leverra",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "bin": { "leverra-rules": "dist/bin.js" },
+  "files": ["dist", "examples"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepare": "tsup"
+  },
+  "keywords": ["leverra", "prop-firm", "perps", "hyperliquid", "trading", "risk", "challenge", "drawdown", "liquidation"],
+  "devDependencies": {
+    "@types/node": "26.1.1",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.10"
+  },
+  "packageManager": "pnpm@12.16.1"
+}
